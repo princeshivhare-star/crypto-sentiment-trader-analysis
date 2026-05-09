@@ -1,6 +1,8 @@
 import pandas as pd
 
 
+import utils.transport
+import utils.session
 def load_trader_data(path):
     df = pd.read_csv(path)
 
